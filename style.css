@@ -1,0 +1,152 @@
+/* --- အခြေခံ Reset နှင့် Typography --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6; /* ခပ်မှိန်မှိန်နောက်ခံအရောင် */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Screen တစ်ခုလုံးစာ အလယ်မှာရှိနေစေမယ် */
+  padding: 20px; /* Mobile မှာ ဘေးကပ်မနေအောင် */
+}
+
+/* --- MAIN CARD CONTAINER --- */
+.profile-card {
+  background-color: white;
+  width: 100%; /* Responsive ဖြစ်စေဖို့ */
+  max-width: 350px; /* Desktop မှာ ဒီထက်ပိုမကြီးစေဘူး */
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); /* နူးညံ့တဲ့အရိပ် */
+  overflow: hidden; /* Border ဝိုင်းတာနဲ့ ပုံကိုညီနေစေမယ် */
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover effect: Card ကို ကြွတက်လာစေမယ် */
+.profile-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* --- IMAGE SECTION --- */
+.card-header {
+  width: 100%;
+  height: 130px; /* ပုံနောက်ခံရဲ့အမြင့် */
+  background: linear-gradient(
+    135deg,
+    #667eea 0%,
+    #764ba2 100%
+  ); /* လှပတဲ့ Gradient နောက်ခံ */
+  position: relative;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%; /* စက်ဝိုင်းပုံဖြစ်စေမယ် */
+  border: 5px solid white; /* ပုံဘေးက အဖြူရောင်ဘောင် */
+  object-fit: cover; /* * အရေးကြီးဆုံး * ပုံမရှုံ့/မပြဲဘဲ အချိုးကျ ဖြတ်ညှိပေးတယ် */
+  position: absolute;
+  bottom: -60px; /* နောက်ခံရဲ့အောက်ကို ထွက်နေစေမယ် */
+  left: 50%;
+  transform: translateX(-50%); /* ပုံကို အလယ်တည့်တည့်မှာ ထားမယ် */
+}
+
+/* --- BODY SECTION (Text content) --- */
+.card-body {
+  padding: 70px 30px 20px 30px; /* အပေါ် padding ကို ပုံရှိတဲ့အထိ ချန်ထားမယ် */
+}
+
+.name {
+  font-size: 1.6rem;
+  color: #333;
+  font-weight: 700;
+}
+
+.title {
+  font-size: 1rem;
+  color: #764ba2; /* ခေါင်းစဉ်ကို အရောင်ပေးမယ် */
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.bio {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* --- FOOTER SECTION (Social Icons) --- */
+.card-footer {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* Icon များကြား နေရာလွတ် */
+  padding-bottom: 25px;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #f0f2f5;
+  color: #555;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* Hover effects for each social icon */
+.social-icon:hover {
+  color: white;
+}
+
+.social-icon[title="Facebook"]:hover {
+  background-color: #1877f2;
+}
+
+.social-icon[title="GitHub"]:hover {
+  background-color: #333;
+}
+
+.social-icon[title="LinkedIn"]:hover {
+  background-color: #0077b5;
+}
+
+/* --- ACTION BUTTON SECTION --- */
+.action-section {
+  padding-bottom: 30px;
+}
+
+.contact-btn {
+  display: inline-block;
+  padding: 12px 35px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.contact-btn:hover {
+  transform: scale(1.05); /* Hover လုပ်ရင် နည်းနည်းကြီးလာစေမယ် */
+  box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+}
